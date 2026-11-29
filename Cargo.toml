@@ -16,7 +16,7 @@ flate2 = "1"
 futures = "0.3"
 gif = "0.14"
 global-hotkey = "=0.10.0"
-html5ever = "0.27"
+html5ever = "0.40"
 gpui-kit = "=0.11.0"
 image = { version = "0.25", default-features = false, features = ["gif", "jpeg"] }
 image-webp = "0.2.4"
