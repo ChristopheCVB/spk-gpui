@@ -61,7 +61,7 @@ objc2-av-foundation = { version = "0.3", default-features = false, features = ["
 objc2-core-audio = { version = "0.3", default-features = false, features = ["AudioHardware", "AudioHardwareDeprecated"] }
 objc2-core-audio-types = { version = "0.3", default-features = false, features = ["CoreAudioBaseTypes"] }
 objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo"] }
-screencapturekit = { version = "=11.1.2", features = ["macos_15_0"] }
+screencapturekit = { version = "=12.0.0", features = ["macos_15_0"] }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 ashpd = { version = "0.14.1", default-features = false, features = ["async-io", "screencast", "settings"] }
