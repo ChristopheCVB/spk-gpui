@@ -55,7 +55,7 @@ jobs:
         if: inputs.release-tag != ''
         shell: bash
         run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.5.0
       - name: Select Xcode for ScreenCaptureKit
         if: runner.os == 'macOS'
         shell: bash
